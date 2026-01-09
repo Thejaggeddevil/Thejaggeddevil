@@ -1,5 +1,5 @@
 <div align="center">
-  <h1> Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>, I'm Mansi Bhandari!</h1>
+  <h1> Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>, I'm Manoj Kumar Sah!</h1>
 <div align="left">
 
 
@@ -8,12 +8,12 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Montserrat&color=blue&vCenter=true&lines=Full+Stack+Developer👩‍🔬+from+India;App+Development+Enthusiast+📊;Open+Source+Contributor;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Montserrat&color=blue&vCenter=true&lines=Full+Stack+Developer👩‍🔬+from+India;Web+Development+Enthusiast+📊;Open+Source+Contributor;)](https://git.io/typing-svg)
 </div>
 
 <br>
 <div align = "center">       
-  👾 Contributor @ Hacktoberfest2024 <br>   
+  👾 Contributor @ Navgurukul 2024 <br>   
   🫂 Looking to collaborate on Open Source Projects<br>    
    </div>
 
@@ -23,7 +23,7 @@
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/mansi____bhandari/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mansi3115) [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mansibhandari3156) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Mansi__Bhandari) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/mahi_7870/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manoj-kumar-sah1/)
 
 </div>
 <div align="center">
@@ -35,26 +35,26 @@
 
 <div align="center">
 <p>
-🚀 Fueled by curiosity and a drive to build meaningful tech, I'm a Computer Science Engineering student at MLVT. I’m currently diving deep into Android development using Jetpack Compose and experimenting with full-stack solutions .
+🚀 Driven by curiosity and a commitment to building meaningful solutions, I work as a Project Associate at IISc (CSA Department) and actively contribute to research, workshops, and academic events. Alongside my role, I’m building my technical foundation in full-stack development, computer systems, and machine learning workflows .
 
-🛠️ I’ve built projects like a calculator, unit converter, to-do list, and even a flip timer productivity app called Turno. I've contributed to open-source through Hacktoberfest 2024. I show up, build, learn—and that’s what matters most.
+🛠️ I’ve managed and supported multiple high-impact workshops, coordinated research activities, and handled operational tasks end-to-end. On the technical side, I enjoy working on practical projects that strengthen my development skills and improve my problem-solving mindset.
 
-🌐 I'm also passionate about making tech simple and accessible. Whether it’s solving DSA, managing events, or learning new stacks—I’m all in.
+🌐 I’m passionate about making technology organised, efficient, and accessible—whether it's streamlining department operations, supporting faculty and researchers, or learning new tools to improve workflow efficiency.
 
-💬 Open to collabs, open source, and learning with like-minded folks. Let’s turn ideas into impact.
+💬 Always open to collaboration, learning, and taking on new challenges. If it involves growth, teamwork, or impact—I’m all in.
 
 </p>
 
 <br>
 </div>
 
-- 🌱 I’m currently learning **Blockchain**
+- 🌱 I’m currently learning **Full Stack**
 
-- 👯 I’m looking to collaborate on **Full Stack App Development Projects**
+- 👯 I’m looking to collaborate on **Full Stack Web Development Projects**
 
-- 💬 Ask me about **App Development**
+- 💬 Ask me about **Frontend Development**
 
-- 📫 How to reach me **mansibhandari3156@gmail.com**
+- 📫 How to reach me **manojkumarsah7870@gmail.com**
 
 - 👨‍💻 I love to attend Tech events/Meetups and make new connections.
 
@@ -67,79 +67,55 @@
 <table align="center">
     <!-- Languages -->
     <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">Languages:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=java,kotlin,python"/></td>
-    </tr> <!-- Frontend -->
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Languages:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=c,js,python"/></td>
+    </tr>
+      <tr>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Frontend:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=html,css,"/></td>
+    </tr>
     <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">Frontend:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=html,css,nextjs,tailwind,materialui"/></td>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Backend:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=firebase,nodejs,express"/></td>
     </tr>
 <!-- Backend -->
     <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">Backend:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=firebase,nodejs,express,fastapi,flask"/></td>
-    </tr>    <!-- Database -->
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">Database:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,supabase"/></td>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Database</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=mongodb,mysql"/></td>
     </tr>
-<!-- AI / ML -->
     <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">AI / ML:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"/></td>
+        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Version Control:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=git,github,gitlab"/></td>
     </tr>
-    <!-- Blockchain -->
     <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">Blockchain:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=solidity,ethereum"/></td>
-    </tr>
-    <!-- DevOps & Tools -->
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">DevOps & Tools:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=git,github,aws,vercel"/></td>
-    </tr>  <!-- Mobile -->
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">Mobile:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=androidstudio,flutter"/></td>
+       <td style="font-weight: bold; padding-right: 10px; vertical-align: middle; border: none;">OS Systems:</td>
+        <td><img height="40" src="https://skillicons.dev/icons?i=windows,linux"/></td>
     </tr>
 </table>
 </div>
 
+# 📊 GitHub Stats
 
-#  GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manoj2s&show_icons=true&theme=dark&hide_border=false&count_private=true&include_all_commits=true)
 
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Manoj2s&theme=dark&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api?username=thejaggeddevil&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=thejaggeddevil&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thejaggeddevil&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manoj2s&layout=compact&theme=dark&hide_border=false)<br>
+![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manoj2s&theme=github_dark)
 
 
 <h2 align="center">Profile Stats</h2>
 
-<a href="https://github.com/thejaggeddevil">
-   <img height="155em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thejaggeddevil&theme=algolia"/>
-   <img height="155em" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thejaggeddevil&theme=algolia" />
-   <img height="191em" src="https://github-readme-stats.vercel.app/api?username=thejaggeddevil&hide_border=true&show=reviews,prs_merged,prs_merged_percentage&theme=algolia" />
-   <img height="191em" src="https://github-readme-streak-stats.herokuapp.com/?user=thejaggeddevil&theme=algolia&hide_border=true&stroke=0000"  />
+<a href="https://github.com/Manoj2s">
+   <img height="155em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manoj2s&theme=algolia"/>
+   <img height="155em" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Manoj2s&theme=algolia" />
+   <img height="191em" src="https://github-readme-stats.vercel.app/api?username=Manoj2s&hide_border=true&show=reviews,prs_merged,prs_merged_percentage&theme=algolia" />
+   <img height="191em" src="https://github-readme-streak-stats.herokuapp.com/?user=Manoj2s&theme=algolia&hide_border=true&stroke=0000" />
 </a>
 
-<img width="808" src="https://github-readme-activity-graph.vercel.app/graph?username=thejaggeddevil&bg_color=050f2c&color=00aeff&line=00aeff&point=ffffff&area=true&hide_border=true"/>
-
-<img src="https://stats.quine.sh/thejaggeddevil/github?theme=dark" width="400">
-<img src="https://stats.quine.sh/thejaggeddevil/dependencies?theme=dark" width="400"><br>
-<img src="https://stats.quine.sh/thejaggeddevil/topics-over-time?theme=dark" width="400">
-<img src="https://stats.quine.sh/thejaggeddevil/languages-over-time?theme=dark" width="400">
 
 
-##  GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=thejaggeddevil&theme=darkhub)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-<!--
-<div align="center">
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=mansi_b3156&theme=nightowl&animated=true"width="100%" style="max-width: 250px; height: auto; alt="LeetCode Badges" />
--->
 
 
 
@@ -154,7 +130,7 @@
 <p align="left">
 
 <img src="https://user-images.githubusercontent.com/48355572/234945747-bf397684-9a28-4601-b81a-c09deff53a49.gif" width="18px" height="14px">
-Regarding any issues, feel free to drop a mail at — <a href="mailto:mansibhandari3156@gmail.com"><b>mansibhandari3156@gmail.com</b></a>
+Regarding any issues, feel free to drop a mail at — <a href="manojkumarsah7870@gmail.com"><b>manojkumarsah7870@gmail.com</b></a>
 </p>
 <!-- Snake Game Repo View -->
 
